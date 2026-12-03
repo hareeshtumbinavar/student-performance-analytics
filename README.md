@@ -150,16 +150,5 @@ The SQLite database (`student_data.db`) is created automatically when the app st
 8. Save the batch.
 9. Search a student from the Student History page.
 
-## Portfolio focus
 
-This project demonstrates:
 
-- data ingestion from multiple file formats
-- schema and data-quality validation
-- deterministic feature engineering
-- relational data modeling with SQLAlchemy and SQLite
-- reusable analytics functions
-- interactive business-style dashboards
-- batch persistence and historical student lookup
-- export pipelines for CSV and Excel, plus summary PDF reports
-- unit tests for core data logic
